@@ -56,9 +56,6 @@ class PatientInsightsDashboard:
             include=["int64", "float64"]
         ).columns.tolist()
 
-    # ----------------------------------------
-    # SIDEBAR FILTERS (40% COMPLETED)
-    # ----------------------------------------
     def apply_basic_filters(self):
 
         st.sidebar.header("🔎 Filter Panel")
@@ -198,45 +195,6 @@ class PatientInsightsDashboard:
             # st.write(f"3) Average{selected_metric}:{round(mean,2)}")
             # st.write(f"4) Boxplot shows presence of possible outliers.") 
             # st.write(f"5) Heatmap shows relationship among BMI,Sugar,BP,etc.")
-
-
-            # ----------------------------------------
-            # STUDENTS COMPLETE FROM HERE (60%)
-            # ----------------------------------------
-
-            # TASK 1:
-            # Create a 2x2 layout using st.columns()
-
-            # Example:
-            # col1, col2 = st.columns(2)
-
-            # TASK 2:
-            # Build Bar Chart (Matplotlib)
-            # Use self.filtered_data
-
-            # TASK 3:
-            # Build Pie Chart
-
-            # TASK 4:
-            # Build Histogram with KDE (Seaborn)
-
-            # TASK 5:
-            # Build Boxplot for Outlier Detection
-
-            # TASK 6:
-            # Add KPI Metrics:
-            # - Mean
-            # - Max
-            # - Min
-            # - Standard Deviation
-
-            # TASK 7:
-            # Add Correlation Heatmap (Bonus)
-
-            # TASK 8:
-            # Add Health Insight Summary Section
-            # Write 3–5 observations based on filtered data
-
             pass
 
 
@@ -258,4 +216,5 @@ def main():
 
 
 if __name__ == "__main__":
+
     main()
